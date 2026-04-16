@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CX App</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+#splash {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #111;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    font-size: 50px;
+    color: #00e5ff;
+}
+
+.loader {
+    margin-top: 20px;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #333;
+    border-top: 4px solid #00e5ff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+#app {
+    display: none;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="splash">
+    <div class="logo">CX</div>
+    <div class="loader"></div>
+</div>
+
+<div id="app">
+    <h2>الخدمات 💈</h2>
+    <p>حلاقة شعر - 25 ريال</p>
+    <p>حلاقة دقن - 25 ريال</p>
+    <p>بكج شامل - 100 ريال</p>
+</div>
+
+<script>
+setTimeout(() => {
+    document.getElementById("splash").style.display = "none";
+    document.getElementById("app").style.display = "block";
+}, 3000);
+</script>
+
+</body>
+</html>
